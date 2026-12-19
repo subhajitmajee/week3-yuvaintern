@@ -1,0 +1,5 @@
+Method,Silhouette,Davies_Bouldin,Calinski_Harabasz,ARI,NMI,Purity,Aligned_Accuracy
+K-Means (30D Scaled),0.345,1.3123,267.7,0.6707,0.5546,0.9104,0.9104
+K-Means (2D PCA),0.5085,0.8467,580.9,0.6592,0.5404,0.9069,0.9069
+Hierarchical Ward (30D),0.3394,1.37,248.6,0.575,0.4569,0.8805,0.8805
+Hierarchical Ward (2D PCA),0.5046,0.8591,568.9,0.6594,0.538,0.9069,0.9069

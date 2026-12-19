@@ -1,0 +1,1073 @@
+{
+  "random_state": 42,
+  "dataset": {
+    "name": "Breast Cancer Wisconsin (Diagnostic)",
+    "source": "scikit-learn load_breast_cancer (UCI ML Repository)",
+    "n_samples": 569,
+    "n_features": 30,
+    "n_missing": 0,
+    "n_duplicates": 0,
+    "positive_class": "Malignant (1)",
+    "negative_class": "Benign (0)",
+    "n_malignant": 212,
+    "n_benign": 357,
+    "malignant_pct": 37.3,
+    "benign_pct": 62.7,
+    "descriptive_stats": [
+      {
+        "feature": "mean radius",
+        "mean": 14.127,
+        "std": 3.524,
+        "min": 6.981,
+        "median": 13.37,
+        "max": 28.11,
+        "benign_mean": 12.147,
+        "malignant_mean": 17.463,
+        "ratio_m_to_b": 1.44
+      },
+      {
+        "feature": "mean texture",
+        "mean": 19.29,
+        "std": 4.301,
+        "min": 9.71,
+        "median": 18.84,
+        "max": 39.28,
+        "benign_mean": 17.915,
+        "malignant_mean": 21.605,
+        "ratio_m_to_b": 1.21
+      },
+      {
+        "feature": "mean perimeter",
+        "mean": 91.969,
+        "std": 24.299,
+        "min": 43.79,
+        "median": 86.24,
+        "max": 188.5,
+        "benign_mean": 78.075,
+        "malignant_mean": 115.365,
+        "ratio_m_to_b": 1.48
+      },
+      {
+        "feature": "mean area",
+        "mean": 654.889,
+        "std": 351.914,
+        "min": 143.5,
+        "median": 551.1,
+        "max": 2501.0,
+        "benign_mean": 462.79,
+        "malignant_mean": 978.376,
+        "ratio_m_to_b": 2.11
+      },
+      {
+        "feature": "mean smoothness",
+        "mean": 0.096,
+        "std": 0.014,
+        "min": 0.053,
+        "median": 0.096,
+        "max": 0.163,
+        "benign_mean": 0.092,
+        "malignant_mean": 0.103,
+        "ratio_m_to_b": 1.11
+      },
+      {
+        "feature": "mean compactness",
+        "mean": 0.104,
+        "std": 0.053,
+        "min": 0.019,
+        "median": 0.093,
+        "max": 0.345,
+        "benign_mean": 0.08,
+        "malignant_mean": 0.145,
+        "ratio_m_to_b": 1.81
+      },
+      {
+        "feature": "mean concavity",
+        "mean": 0.089,
+        "std": 0.08,
+        "min": 0.0,
+        "median": 0.062,
+        "max": 0.427,
+        "benign_mean": 0.046,
+        "malignant_mean": 0.161,
+        "ratio_m_to_b": 3.49
+      },
+      {
+        "feature": "mean concave points",
+        "mean": 0.049,
+        "std": 0.039,
+        "min": 0.0,
+        "median": 0.034,
+        "max": 0.201,
+        "benign_mean": 0.026,
+        "malignant_mean": 0.088,
+        "ratio_m_to_b": 3.42
+      },
+      {
+        "feature": "mean symmetry",
+        "mean": 0.181,
+        "std": 0.027,
+        "min": 0.106,
+        "median": 0.179,
+        "max": 0.304,
+        "benign_mean": 0.174,
+        "malignant_mean": 0.193,
+        "ratio_m_to_b": 1.11
+      },
+      {
+        "feature": "mean fractal dimension",
+        "mean": 0.063,
+        "std": 0.007,
+        "min": 0.05,
+        "median": 0.062,
+        "max": 0.097,
+        "benign_mean": 0.063,
+        "malignant_mean": 0.063,
+        "ratio_m_to_b": 1.0
+      },
+      {
+        "feature": "worst radius",
+        "mean": 16.269,
+        "std": 4.833,
+        "min": 7.93,
+        "median": 14.97,
+        "max": 36.04,
+        "benign_mean": 13.38,
+        "malignant_mean": 21.135,
+        "ratio_m_to_b": 1.58
+      },
+      {
+        "feature": "worst perimeter",
+        "mean": 107.261,
+        "std": 33.603,
+        "min": 50.41,
+        "median": 97.66,
+        "max": 251.2,
+        "benign_mean": 87.006,
+        "malignant_mean": 141.37,
+        "ratio_m_to_b": 1.62
+      },
+      {
+        "feature": "worst area",
+        "mean": 880.583,
+        "std": 569.357,
+        "min": 185.2,
+        "median": 686.5,
+        "max": 4254.0,
+        "benign_mean": 558.899,
+        "malignant_mean": 1422.286,
+        "ratio_m_to_b": 2.54
+      },
+      {
+        "feature": "worst concavity",
+        "mean": 0.272,
+        "std": 0.209,
+        "min": 0.0,
+        "median": 0.227,
+        "max": 1.252,
+        "benign_mean": 0.166,
+        "malignant_mean": 0.451,
+        "ratio_m_to_b": 2.71
+      },
+      {
+        "feature": "worst concave points",
+        "mean": 0.115,
+        "std": 0.066,
+        "min": 0.0,
+        "median": 0.1,
+        "max": 0.291,
+        "benign_mean": 0.074,
+        "malignant_mean": 0.182,
+        "ratio_m_to_b": 2.45
+      }
+    ],
+    "top_outliers": [
+      {
+        "feature": "area error",
+        "outliers": 65,
+        "pct": 11.4
+      },
+      {
+        "feature": "radius error",
+        "outliers": 38,
+        "pct": 6.7
+      },
+      {
+        "feature": "perimeter error",
+        "outliers": 38,
+        "pct": 6.7
+      },
+      {
+        "feature": "worst area",
+        "outliers": 35,
+        "pct": 6.2
+      },
+      {
+        "feature": "smoothness error",
+        "outliers": 30,
+        "pct": 5.3
+      },
+      {
+        "feature": "compactness error",
+        "outliers": 28,
+        "pct": 4.9
+      },
+      {
+        "feature": "fractal dimension error",
+        "outliers": 28,
+        "pct": 4.9
+      },
+      {
+        "feature": "symmetry error",
+        "outliers": 27,
+        "pct": 4.7
+      }
+    ],
+    "top_corr_pairs": [
+      {
+        "f1": "mean radius",
+        "f2": "mean perimeter",
+        "r": 0.9979
+      },
+      {
+        "f1": "worst radius",
+        "f2": "worst perimeter",
+        "r": 0.9937
+      },
+      {
+        "f1": "mean radius",
+        "f2": "mean area",
+        "r": 0.9874
+      },
+      {
+        "f1": "mean perimeter",
+        "f2": "mean area",
+        "r": 0.9865
+      },
+      {
+        "f1": "worst radius",
+        "f2": "worst area",
+        "r": 0.984
+      },
+      {
+        "f1": "worst perimeter",
+        "f2": "worst area",
+        "r": 0.9776
+      },
+      {
+        "f1": "radius error",
+        "f2": "perimeter error",
+        "r": 0.9728
+      },
+      {
+        "f1": "mean perimeter",
+        "f2": "worst perimeter",
+        "r": 0.9704
+      },
+      {
+        "f1": "mean radius",
+        "f2": "worst radius",
+        "r": 0.9695
+      },
+      {
+        "f1": "mean perimeter",
+        "f2": "worst radius",
+        "r": 0.9695
+      }
+    ],
+    "n_high_corr_pairs_ge_090": 21
+  },
+  "pca": {
+    "pc1_variance_pct": 44.27,
+    "pc2_variance_pct": 18.97,
+    "pc12_variance_pct": 63.24,
+    "n_components_90": 7,
+    "n_components_95": 10,
+    "n_components_99": 17,
+    "var_at_90_pct": 91.01,
+    "var_at_95_pct": 95.16,
+    "var_at_99_pct": 99.11,
+    "table_pc1_12": [
+      {
+        "pc": "PC1",
+        "eigenvalue": 13.305,
+        "var_pct": 44.27,
+        "cum_var_pct": 44.27
+      },
+      {
+        "pc": "PC2",
+        "eigenvalue": 5.701,
+        "var_pct": 18.97,
+        "cum_var_pct": 63.24
+      },
+      {
+        "pc": "PC3",
+        "eigenvalue": 2.823,
+        "var_pct": 9.39,
+        "cum_var_pct": 72.64
+      },
+      {
+        "pc": "PC4",
+        "eigenvalue": 1.984,
+        "var_pct": 6.6,
+        "cum_var_pct": 79.24
+      },
+      {
+        "pc": "PC5",
+        "eigenvalue": 1.652,
+        "var_pct": 5.5,
+        "cum_var_pct": 84.73
+      },
+      {
+        "pc": "PC6",
+        "eigenvalue": 1.209,
+        "var_pct": 4.02,
+        "cum_var_pct": 88.76
+      },
+      {
+        "pc": "PC7",
+        "eigenvalue": 0.676,
+        "var_pct": 2.25,
+        "cum_var_pct": 91.01
+      },
+      {
+        "pc": "PC8",
+        "eigenvalue": 0.477,
+        "var_pct": 1.59,
+        "cum_var_pct": 92.6
+      },
+      {
+        "pc": "PC9",
+        "eigenvalue": 0.418,
+        "var_pct": 1.39,
+        "cum_var_pct": 93.99
+      },
+      {
+        "pc": "PC10",
+        "eigenvalue": 0.351,
+        "var_pct": 1.17,
+        "cum_var_pct": 95.16
+      },
+      {
+        "pc": "PC11",
+        "eigenvalue": 0.294,
+        "var_pct": 0.98,
+        "cum_var_pct": 96.14
+      },
+      {
+        "pc": "PC12",
+        "eigenvalue": 0.262,
+        "var_pct": 0.87,
+        "cum_var_pct": 97.01
+      }
+    ],
+    "top_loadings": {
+      "PC1": [
+        {
+          "feature": "mean concave points",
+          "loading": 0.261
+        },
+        {
+          "feature": "mean concavity",
+          "loading": 0.258
+        },
+        {
+          "feature": "worst concave points",
+          "loading": 0.251
+        },
+        {
+          "feature": "mean compactness",
+          "loading": 0.239
+        },
+        {
+          "feature": "worst perimeter",
+          "loading": 0.237
+        },
+        {
+          "feature": "worst concavity",
+          "loading": 0.229
+        }
+      ],
+      "PC2": [
+        {
+          "feature": "mean fractal dimension",
+          "loading": 0.367
+        },
+        {
+          "feature": "fractal dimension error",
+          "loading": 0.28
+        },
+        {
+          "feature": "worst fractal dimension",
+          "loading": 0.275
+        },
+        {
+          "feature": "mean radius",
+          "loading": -0.234
+        },
+        {
+          "feature": "compactness error",
+          "loading": 0.233
+        },
+        {
+          "feature": "mean area",
+          "loading": -0.231
+        }
+      ],
+      "PC3": [
+        {
+          "feature": "texture error",
+          "loading": 0.375
+        },
+        {
+          "feature": "smoothness error",
+          "loading": 0.309
+        },
+        {
+          "feature": "symmetry error",
+          "loading": 0.289
+        },
+        {
+          "feature": "worst symmetry",
+          "loading": -0.271
+        },
+        {
+          "feature": "radius error",
+          "loading": 0.268
+        },
+        {
+          "feature": "perimeter error",
+          "loading": 0.267
+        }
+      ]
+    }
+  },
+  "clustering": {
+    "k_range": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "optimal_k_silhouette": 2,
+    "ward_cut_height": 78.22,
+    "k_sweep": [
+      {
+        "k": 2,
+        "inertia": 11595.5,
+        "silhouette": 0.345,
+        "davies_bouldin": 1.3123,
+        "calinski_harabasz": 267.7
+      },
+      {
+        "k": 3,
+        "inertia": 10061.8,
+        "silhouette": 0.3144,
+        "davies_bouldin": 1.5294,
+        "calinski_harabasz": 197.1
+      },
+      {
+        "k": 4,
+        "inertia": 9257.4,
+        "silhouette": 0.2803,
+        "davies_bouldin": 1.4967,
+        "calinski_harabasz": 158.9
+      },
+      {
+        "k": 5,
+        "inertia": 8557.7,
+        "silhouette": 0.1585,
+        "davies_bouldin": 1.7498,
+        "calinski_harabasz": 140.3
+      },
+      {
+        "k": 6,
+        "inertia": 7970.3,
+        "silhouette": 0.1604,
+        "davies_bouldin": 1.7197,
+        "calinski_harabasz": 128.6
+      },
+      {
+        "k": 7,
+        "inertia": 7540.3,
+        "silhouette": 0.1532,
+        "davies_bouldin": 1.6772,
+        "calinski_harabasz": 118.4
+      },
+      {
+        "k": 8,
+        "inertia": 7192.2,
+        "silhouette": 0.1392,
+        "davies_bouldin": 1.5413,
+        "calinski_harabasz": 110.1
+      }
+    ],
+    "methods": [
+      {
+        "method": "K-Means (30D Scaled)",
+        "silhouette": 0.345,
+        "davies_bouldin": 1.3123,
+        "calinski_harabasz": 267.7,
+        "ari": 0.6707,
+        "nmi": 0.5546,
+        "purity": 0.9104,
+        "aligned_accuracy": 0.9104,
+        "counts": {
+          "benign_cluster": 380,
+          "malignant_cluster": 189
+        }
+      },
+      {
+        "method": "K-Means (2D PCA)",
+        "silhouette": 0.5085,
+        "davies_bouldin": 0.8467,
+        "calinski_harabasz": 580.9,
+        "ari": 0.6592,
+        "nmi": 0.5404,
+        "purity": 0.9069,
+        "aligned_accuracy": 0.9069,
+        "counts": {
+          "benign_cluster": 378,
+          "malignant_cluster": 191
+        }
+      },
+      {
+        "method": "Hierarchical Ward (30D)",
+        "silhouette": 0.3394,
+        "davies_bouldin": 1.37,
+        "calinski_harabasz": 248.6,
+        "ari": 0.575,
+        "nmi": 0.4569,
+        "purity": 0.8805,
+        "aligned_accuracy": 0.8805,
+        "counts": {
+          "benign_cluster": 385,
+          "malignant_cluster": 184
+        }
+      },
+      {
+        "method": "Hierarchical Ward (2D PCA)",
+        "silhouette": 0.5046,
+        "davies_bouldin": 0.8591,
+        "calinski_harabasz": 568.9,
+        "ari": 0.6594,
+        "nmi": 0.538,
+        "purity": 0.9069,
+        "aligned_accuracy": 0.9069,
+        "counts": {
+          "benign_cluster": 374,
+          "malignant_cluster": 195
+        }
+      }
+    ],
+    "linkage_comparison": [
+      {
+        "method": "Ward",
+        "silhouette": 0.3394,
+        "davies_bouldin": 1.37,
+        "calinski_harabasz": 248.6,
+        "ari": 0.575,
+        "nmi": 0.4569,
+        "purity": 0.8805,
+        "aligned_accuracy": 0.8805,
+        "counts": {
+          "benign_cluster": 385,
+          "malignant_cluster": 184
+        }
+      },
+      {
+        "method": "Complete",
+        "silhouette": 0.6607,
+        "davies_bouldin": 0.4497,
+        "calinski_harabasz": 27.9,
+        "ari": 0.0048,
+        "nmi": 0.0102,
+        "purity": 0.6309,
+        "aligned_accuracy": 0.6309,
+        "counts": {
+          "benign_cluster": 567,
+          "malignant_cluster": 2
+        }
+      },
+      {
+        "method": "Average",
+        "silhouette": 0.634,
+        "davies_bouldin": 0.6799,
+        "calinski_harabasz": 32.5,
+        "ari": 0.0073,
+        "nmi": 0.0151,
+        "purity": 0.6327,
+        "aligned_accuracy": 0.6327,
+        "counts": {
+          "benign_cluster": 566,
+          "malignant_cluster": 3
+        }
+      },
+      {
+        "method": "Single",
+        "silhouette": 0.6607,
+        "davies_bouldin": 0.4497,
+        "calinski_harabasz": 27.9,
+        "ari": 0.0048,
+        "nmi": 0.0102,
+        "purity": 0.6309,
+        "aligned_accuracy": 0.6309,
+        "counts": {
+          "benign_cluster": 567,
+          "malignant_cluster": 2
+        }
+      }
+    ],
+    "cluster_profile": [
+      {
+        "feature": "mean radius",
+        "cluster0_benign": 12.422,
+        "cluster1_malignant": 17.557,
+        "fold_diff": 1.41
+      },
+      {
+        "feature": "mean perimeter",
+        "cluster0_benign": 79.814,
+        "cluster1_malignant": 116.408,
+        "fold_diff": 1.46
+      },
+      {
+        "feature": "mean area",
+        "cluster0_benign": 486.39,
+        "cluster1_malignant": 993.67,
+        "fold_diff": 2.04
+      },
+      {
+        "feature": "mean concavity",
+        "cluster0_benign": 0.044,
+        "cluster1_malignant": 0.18,
+        "fold_diff": 4.11
+      },
+      {
+        "feature": "mean concave points",
+        "cluster0_benign": 0.026,
+        "cluster1_malignant": 0.094,
+        "fold_diff": 3.55
+      },
+      {
+        "feature": "mean texture",
+        "cluster0_benign": 18.261,
+        "cluster1_malignant": 21.359,
+        "fold_diff": 1.17
+      },
+      {
+        "feature": "worst radius",
+        "cluster0_benign": 13.771,
+        "cluster1_malignant": 21.292,
+        "fold_diff": 1.55
+      },
+      {
+        "feature": "worst area",
+        "cluster0_benign": 596.759,
+        "cluster1_malignant": 1451.234,
+        "fold_diff": 2.43
+      },
+      {
+        "feature": "worst concavity",
+        "cluster0_benign": 0.164,
+        "cluster1_malignant": 0.49,
+        "fold_diff": 2.99
+      },
+      {
+        "feature": "worst concave points",
+        "cluster0_benign": 0.077,
+        "cluster1_malignant": 0.19,
+        "fold_diff": 2.46
+      }
+    ]
+  },
+  "supervised": {
+    "train_size": 455,
+    "test_size": 114,
+    "test_malignant": 42,
+    "test_benign": 72,
+    "cv_folds": 5,
+    "tuning_metric": "roc_auc",
+    "best_model_name": "Logistic Regression",
+    "best_model": {
+      "model": "Logistic Regression",
+      "grid_combos": 12,
+      "total_fits": 60,
+      "baseline_cv_roc_auc": 0.9958,
+      "baseline_cv_f1": 0.964,
+      "tuned_cv_roc_auc": 0.9959,
+      "tuned_cv_roc_auc_std": 0.0046,
+      "tuned_cv_f1": 0.964,
+      "tuned_cv_acc": 0.9736,
+      "cv_auc_delta": 0.0001,
+      "fold_roc_aucs": [
+        0.9954,
+        0.999,
+        1.0,
+        0.9871,
+        0.9979
+      ],
+      "best_params": {
+        "C": 1.0,
+        "solver": "liblinear"
+      },
+      "test_accuracy": 0.9737,
+      "test_balanced_accuracy": 0.9692,
+      "test_precision": 0.9756,
+      "test_recall": 0.9524,
+      "test_specificity": 0.9861,
+      "test_npv": 0.9726,
+      "test_f1": 0.9639,
+      "test_mcc": 0.9433,
+      "test_kappa": 0.9432,
+      "test_roc_auc": 0.996,
+      "test_ap": 0.9943,
+      "confusion_matrix": {
+        "tn": 71,
+        "fp": 1,
+        "fn": 2,
+        "tp": 40
+      }
+    },
+    "models": [
+      {
+        "model": "Logistic Regression",
+        "grid_combos": 12,
+        "total_fits": 60,
+        "baseline_cv_roc_auc": 0.9958,
+        "baseline_cv_f1": 0.964,
+        "tuned_cv_roc_auc": 0.9959,
+        "tuned_cv_roc_auc_std": 0.0046,
+        "tuned_cv_f1": 0.964,
+        "tuned_cv_acc": 0.9736,
+        "cv_auc_delta": 0.0001,
+        "fold_roc_aucs": [
+          0.9954,
+          0.999,
+          1.0,
+          0.9871,
+          0.9979
+        ],
+        "best_params": {
+          "C": 1.0,
+          "solver": "liblinear"
+        },
+        "test_accuracy": 0.9737,
+        "test_balanced_accuracy": 0.9692,
+        "test_precision": 0.9756,
+        "test_recall": 0.9524,
+        "test_specificity": 0.9861,
+        "test_npv": 0.9726,
+        "test_f1": 0.9639,
+        "test_mcc": 0.9433,
+        "test_kappa": 0.9432,
+        "test_roc_auc": 0.996,
+        "test_ap": 0.9943,
+        "confusion_matrix": {
+          "tn": 71,
+          "fp": 1,
+          "fn": 2,
+          "tp": 40
+        }
+      },
+      {
+        "model": "SVC (SVM)",
+        "grid_combos": 30,
+        "total_fits": 150,
+        "baseline_cv_roc_auc": 0.9949,
+        "baseline_cv_f1": 0.961,
+        "tuned_cv_roc_auc": 0.9957,
+        "tuned_cv_roc_auc_std": 0.0059,
+        "tuned_cv_f1": 0.9637,
+        "tuned_cv_acc": 0.9736,
+        "cv_auc_delta": 0.0007,
+        "fold_roc_aucs": [
+          0.9979,
+          1.0,
+          0.999,
+          0.984,
+          0.9974
+        ],
+        "best_params": {
+          "C": 5.0,
+          "gamma": 0.01,
+          "kernel": "rbf"
+        },
+        "test_accuracy": 0.9825,
+        "test_balanced_accuracy": 0.9762,
+        "test_precision": 1.0,
+        "test_recall": 0.9524,
+        "test_specificity": 1.0,
+        "test_npv": 0.973,
+        "test_f1": 0.9756,
+        "test_mcc": 0.9626,
+        "test_kappa": 0.9619,
+        "test_roc_auc": 0.9974,
+        "test_ap": 0.9962,
+        "confusion_matrix": {
+          "tn": 72,
+          "fp": 0,
+          "fn": 2,
+          "tp": 40
+        }
+      },
+      {
+        "model": "Random Forest",
+        "grid_combos": 12,
+        "total_fits": 60,
+        "baseline_cv_roc_auc": 0.9889,
+        "baseline_cv_f1": 0.9519,
+        "tuned_cv_roc_auc": 0.989,
+        "tuned_cv_roc_auc_std": 0.0068,
+        "tuned_cv_f1": 0.9519,
+        "tuned_cv_acc": 0.9648,
+        "cv_auc_delta": 0.0001,
+        "fold_roc_aucs": [
+          0.9827,
+          1.0,
+          0.9933,
+          0.9863,
+          0.9825
+        ],
+        "best_params": {
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "n_estimators": 100
+        },
+        "test_accuracy": 0.9737,
+        "test_balanced_accuracy": 0.9643,
+        "test_precision": 1.0,
+        "test_recall": 0.9286,
+        "test_specificity": 1.0,
+        "test_npv": 0.96,
+        "test_f1": 0.963,
+        "test_mcc": 0.9442,
+        "test_kappa": 0.9426,
+        "test_roc_auc": 0.9929,
+        "test_ap": 0.9893,
+        "confusion_matrix": {
+          "tn": 72,
+          "fp": 0,
+          "fn": 3,
+          "tp": 39
+        }
+      },
+      {
+        "model": "PCA (95%) + LogReg",
+        "grid_combos": 6,
+        "total_fits": 30,
+        "baseline_cv_roc_auc": 0.9943,
+        "baseline_cv_f1": 0.9671,
+        "tuned_cv_roc_auc": 0.9945,
+        "tuned_cv_roc_auc_std": 0.0055,
+        "tuned_cv_f1": 0.9638,
+        "tuned_cv_acc": 0.9736,
+        "cv_auc_delta": 0.0002,
+        "fold_roc_aucs": [
+          0.9954,
+          0.9979,
+          1.0,
+          0.984,
+          0.9954
+        ],
+        "best_params": {
+          "C": 0.5
+        },
+        "test_accuracy": 0.9825,
+        "test_balanced_accuracy": 0.9762,
+        "test_precision": 1.0,
+        "test_recall": 0.9524,
+        "test_specificity": 1.0,
+        "test_npv": 0.973,
+        "test_f1": 0.9756,
+        "test_mcc": 0.9626,
+        "test_kappa": 0.9619,
+        "test_roc_auc": 0.9977,
+        "test_ap": 0.9966,
+        "confusion_matrix": {
+          "tn": 72,
+          "fp": 0,
+          "fn": 2,
+          "tp": 40
+        }
+      }
+    ],
+    "threshold_sweep": [
+      {
+        "threshold": 0.2,
+        "precision": 0.9111,
+        "recall": 0.9762,
+        "specificity": 0.9444,
+        "f1": 0.9425,
+        "fp": 4,
+        "fn": 1
+      },
+      {
+        "threshold": 0.3,
+        "precision": 0.9762,
+        "recall": 0.9762,
+        "specificity": 0.9861,
+        "f1": 0.9762,
+        "fp": 1,
+        "fn": 1
+      },
+      {
+        "threshold": 0.4,
+        "precision": 0.9756,
+        "recall": 0.9524,
+        "specificity": 0.9861,
+        "f1": 0.9639,
+        "fp": 1,
+        "fn": 2
+      },
+      {
+        "threshold": 0.5,
+        "precision": 0.9756,
+        "recall": 0.9524,
+        "specificity": 0.9861,
+        "f1": 0.9639,
+        "fp": 1,
+        "fn": 2
+      },
+      {
+        "threshold": 0.6,
+        "precision": 1.0,
+        "recall": 0.9048,
+        "specificity": 1.0,
+        "f1": 0.95,
+        "fp": 0,
+        "fn": 4
+      },
+      {
+        "threshold": 0.7,
+        "precision": 1.0,
+        "recall": 0.9048,
+        "specificity": 1.0,
+        "f1": 0.95,
+        "fp": 0,
+        "fn": 4
+      },
+      {
+        "threshold": 0.8,
+        "precision": 1.0,
+        "recall": 0.8571,
+        "specificity": 1.0,
+        "f1": 0.9231,
+        "fp": 0,
+        "fn": 6
+      }
+    ],
+    "error_samples": [
+      {
+        "test_pos": 4,
+        "actual": "Benign",
+        "predicted": "Malignant",
+        "prob_malignant": 0.511,
+        "mean_radius": 13.38,
+        "mean_texture": 30.72,
+        "mean_concave_points": 0.0326,
+        "worst_area": 705.6
+      },
+      {
+        "test_pos": 16,
+        "actual": "Malignant",
+        "predicted": "Benign",
+        "prob_malignant": 0.063,
+        "mean_radius": 13.8,
+        "mean_texture": 15.79,
+        "mean_concave_points": 0.0507,
+        "worst_area": 812.4
+      },
+      {
+        "test_pos": 87,
+        "actual": "Malignant",
+        "predicted": "Benign",
+        "prob_malignant": 0.321,
+        "mean_radius": 14.22,
+        "mean_texture": 23.12,
+        "mean_concave_points": 0.0662,
+        "worst_area": 762.4
+      }
+    ],
+    "feature_importance": [
+      {
+        "feature": "worst area",
+        "lr_abs_coef": 0.924,
+        "rf_importance": 0.1514
+      },
+      {
+        "feature": "worst concave points",
+        "lr_abs_coef": 0.698,
+        "rf_importance": 0.1265
+      },
+      {
+        "feature": "worst radius",
+        "lr_abs_coef": 0.897,
+        "rf_importance": 0.0935
+      },
+      {
+        "feature": "mean concave points",
+        "lr_abs_coef": 0.955,
+        "rf_importance": 0.0811
+      },
+      {
+        "feature": "worst texture",
+        "lr_abs_coef": 1.424,
+        "rf_importance": 0.0162
+      },
+      {
+        "feature": "worst perimeter",
+        "lr_abs_coef": 0.726,
+        "rf_importance": 0.0836
+      },
+      {
+        "feature": "radius error",
+        "lr_abs_coef": 1.244,
+        "rf_importance": 0.0145
+      },
+      {
+        "feature": "mean concavity",
+        "lr_abs_coef": 0.791,
+        "rf_importance": 0.0508
+      },
+      {
+        "feature": "area error",
+        "lr_abs_coef": 0.933,
+        "rf_importance": 0.0291
+      },
+      {
+        "feature": "worst concavity",
+        "lr_abs_coef": 0.911,
+        "rf_importance": 0.03
+      },
+      {
+        "feature": "worst symmetry",
+        "lr_abs_coef": 1.059,
+        "rf_importance": 0.0133
+      },
+      {
+        "feature": "mean perimeter",
+        "lr_abs_coef": 0.344,
+        "rf_importance": 0.0771
+      }
+    ]
+  },
+  "figures": {
+    "eda_overview": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\eda_overview.png",
+    "correlation_heatmap": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\correlation_heatmap.png",
+    "pca_variance": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\pca_variance.png",
+    "pca_loadings": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\pca_loadings.png",
+    "tsne_pca_comparison": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\tsne_pca_comparison.png",
+    "clustering_diagnostics": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\clustering_diagnostics.png",
+    "kmeans_internal_metrics": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\kmeans_internal_metrics.png",
+    "hierarchical_linkage_comparison": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\hierarchical_linkage_comparison.png",
+    "clusters_pca_2d": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\clusters_pca_2d.png",
+    "cv_fold_breakdown": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\cv_fold_breakdown.png",
+    "model_comparison_roc": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\model_comparison_roc.png",
+    "precision_recall_threshold": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\precision_recall_threshold.png",
+    "confusion_matrix": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\confusion_matrix.png",
+    "feature_importance_learning_curve": "D:\\Subhajit\\Programming_Arena\\Internship\\YuvaIntern\\AI Pioneers Internship\\Week 3\\outputs\\figures\\feature_importance_learning_curve.png"
+  }
+}
